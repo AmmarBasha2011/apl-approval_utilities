@@ -1,0 +1,20 @@
+{
+  "name": "approval_utilities",
+  "package": "approval_utilities",
+  "version": "1.0.0",
+  "title": "مكتبة approval_utilities — مكتبة approval_utilities للغة APL للغة APL",
+  "description": "مكتبة approval_utilities للغة APL. كلمات عربية للغة APL تلف حزمة approval_utilities.",
+  "entry": "approval_utilities_funcs.py",
+  "license": "PSF-2.0",
+  "python": ">=3.9",
+  "requires": [
+    "approval_utilities"
+  ],
+  "libraries": [],
+  "keywords": [
+    "apl",
+    "arabic",
+    "approval_utilities"
+  ],
+  "homepage": "https://github.com/AmmarBasha2011/apl-approval_utilities"
+}
