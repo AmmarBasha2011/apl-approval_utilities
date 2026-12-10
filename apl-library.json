@@ -3,7 +3,7 @@
  "package": "approval_utilities",
  "version": "1.0.0",
  "title": "مكتبة approval_utilities للغة APL",
- "description": "مكتبة approval_utilities للغة APL. كلمات عربية للغة APL تلف حزمة approval_utilities.",
+ "description": "أدوات لاختبارات الموافقة في كود الإنتاج بأسماء عربية: معاملات التحقق وجلب الأوامر التنفيذية.",
  "entry": "approval_utilities_funcs.py",
  "license": "PSF-2.0",
  "python": ">=3.9",
